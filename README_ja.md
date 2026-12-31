@@ -30,8 +30,8 @@ GridSwitch は macOS 用のアプリスイッチャーです。アプリを横�
 ## インストール
 
 1. [最新のリリース](../../releases/latest) を開きます。
-2. `GridSwitch-*.zip` をダウンロードして展開します。
-3. `GridSwitch.app` をアプリケーションフォルダへ移して開きます。メニューバーにアイコンが出ます。
+2. `GridSwitch.dmg` をダウンロードして開きます。
+3. 開いたウィンドウで `GridSwitch.app` を Applications フォルダにドラッグし、アプリケーションフォルダから開きます。メニューバーにアイコンが出ます。
 
 macOS 14 以降と、Apple シリコン搭載の Mac が必要です。アプリは Apple の署名と公証を受けています。
 
